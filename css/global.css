@@ -1,1 +1,9 @@
-body{background-color: blueviolet;}
+body {
+    background-image: url("/images/images-2.jpeg");
+    
+    
+}
+
+p, h1 {
+    color: aqua;
+}
