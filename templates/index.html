@@ -15,6 +15,14 @@
         På denne nettsiden skal jeg gi deg et eksempel på hvordan 
         julenissen kryterer sine ønskelister så grinchen ikke kan lese de.
     </p>
+    <form method="post">
+        <label for="tekst">Skriv et juleønske</label>
+        <input id="tekst" name="tekst" required>
+        <button type="submit">Krypter</button>
+    </form>
+    {% if resultat is not none %}
+    <p>Kryptert tekst: {{ resultat }}</p>
+    {% endif %}
     </div>
     <img src="/static/images/images.jpeg" alt="">
 </body>

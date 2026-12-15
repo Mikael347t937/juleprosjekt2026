@@ -1,8 +1,15 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, request
+from ceaser import encrypt
 
 app = Flask(__name__)
 
 
-@app.route("/")
+@app.route("/", methods=["GET", "POST"])
 def index():
-    return render_template("index.html")
+    resultat = None
+
+    if request.method == "POST":
+        tekst = request.form["tekst"].lower()
+        resultat = encrypt(tekst, 3)
+
+    return render_template("index.html", resultat=resultat)

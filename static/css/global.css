@@ -3,7 +3,7 @@ body {
     min-height: 100vh;
     box-sizing: border-box;
     padding: 24px 16px;
-    background: #17271f url("../images/images-2.jpeg") center / cover no-repeat;
+    background: #17271f url("../images/hacker.gif") center / cover no-repeat;
     font-family: Arial, sans-serif;
     line-height: 1.5;
 }
